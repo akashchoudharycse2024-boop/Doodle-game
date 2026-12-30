@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doodle game clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Doodle game</h1>
+    <p class="scores">Score: <span id="score">0</span> &nbsp; Best: <span id="best">0</span></p>
+    <canvas id="game" width="400" height="600"></canvas>
+    <div class="controls">
+      <button id="left" aria-label="Move left">&#9664;</button>
+      <button id="start">Start game</button>
+      <button id="right" aria-label="Move right">&#9654;</button>
+    </div>
+    <p>Move with the arrow keys or A and D. Red platforms break after one jump.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

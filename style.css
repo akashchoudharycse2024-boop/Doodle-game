@@ -1,0 +1,34 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #14213d;
+  color: #f1f5ff;
+  font-family: "Trebuchet MS", sans-serif;
+  text-align: center;
+}
+main { padding: 12px; }
+h1 { color: #ffc857; }
+p { margin: 8px 0; }
+canvas {
+  display: block;
+  width: min(400px, 92vw, 46vh);
+  margin: auto;
+  border: 3px solid #ffc857;
+  border-radius: 12px;
+}
+.controls { display: flex; justify-content: center; gap: 10px; margin-top: 10px; }
+button {
+  padding: 12px 22px;
+  font: inherit;
+  font-weight: bold;
+  border: 0;
+  border-radius: 8px;
+  background: #ffc857;
+  color: #14213d;
+  cursor: pointer;
+  user-select: none;
+  touch-action: none;
+}
